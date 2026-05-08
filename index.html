@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habib Bentoumi — Developer & Designer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- LOADER -->
+<div class="loader" id="loader">
+    <div class="loader-logo">HB<span>.</span></div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar"></div>
+    </div>
+    <p class="loader-text">Loading Portfolio</p>
+  </div>
+  
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+  
+
+  <!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">HB<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#roles">Services</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact" class="nav-cta">Say Hi</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#projects" onclick="closeMobile()">Work</a></li>
+      <li><a href="#roles" onclick="closeMobile()">Services</a></li>
+      <li><a href="#team" onclick="closeMobile()">Team</a></li>
+      <li><a href="#contact" onclick="closeMobile()">Say Hi</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">                   
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-left reveal">
+        <div class="hero-badge">                                                    
+          <span class="badge-dot"></span>
+          Available for projects
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Habib</span>
+        </h1>
+        <p class="hero-sub">20 y/o Computer Science Engineering Student</p>
+        <p class="hero-roles">
+          Web Developer <span class="sep">•</span> UI/UX Designer <span class="sep">•</span> Graphic Designer
+        </p>
+        <p class="hero-desc">
+          I build modern, high-performance digital experiences that look premium and convert.
+        </p>
+        <div class="hero-btns">                     
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Say Hi</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">20+</span><span class="stat-label">Projects</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Years Exp.</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Dedication</span></div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal reveal-delay">
+        <div class="profile-wrapper">
+          <div class="profile-ring ring-1"></div>
+          <div class="profile-ring ring-2"></div>
+          <div class="profile-card floating">
+            <div class="profile-img-wrap">
+                <img src="ana.png" alt="Habib Bentoumi" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" />
+              </div>              
+          <div class="profile-tag tag-top">
+            <span class="tag-icon">⚡</span> Full Stack Dev
+          </div>
+          <div class="profile-tag tag-bottom">
+            <span class="tag-icon">🎨</span> UI/UX Designer
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ PROJECTS ═══════════════════════════════ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <p class="section-desc">Selected work that showcases design thinking and technical execution.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-img">
+            <img src="tahar 2.png" alt="Optic landing page" style="width:100%;height:100%;object-fit:cover;" />
+            <div class="shine"></div>
+          </div>
+          <div class="project-body">
+            <h3> Landing page</h3>
+            <p>Drag-and-drop landing page creator optimized for conversion rates and performance.</p>
+            <div class="tech-stack">
+              <span>index.html</span><span><script></script>script.js</span><span>style.css</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+      
+        <div class="project-card reveal reveal-delay">
+          <div class="project-img">
+            <img src="redfalcone 2.png" alt="Campain web" style="width:100%;height:100%;object-fit:cover;" />
+            <div class="shine"></div>
+          </div>
+          <div class="project-body">
+            <h3>Campain web</h3>
+            <p>Analytics-first SaaS interface with dark mode, live charts, and team collaboration tools.</p>
+            <div class="tech-stack">
+              <span>Next.js</span><span>Tailwind</span><span>index.html</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+      
+        <div class="project-card reveal">
+          <div class="project-img">
+            <img src="IMG_5678.JPG" alt="Brand Identity System" style="width:100%;height:100%;object-fit:cover;" />
+            <div class="shine"></div>
+          </div>
+          <div class="project-body">
+            <h3>AD Design</h3>
+            <p>A bold and vibrant concept design for Fanta, focused on energy, freshness, and eye-catching orange visuals. </p>
+            <div class="tech-stack">
+              <span>Figma</span><span>Illustrator</span><span>Photoshop</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+      
+        <div class="project-card reveal reveal-delay">
+          <div class="project-img">
+            <img src="IMG_5676.JPG" alt="Landing Page Builder" style="width:100%;height:100%;object-fit:cover;" />
+            <div class="shine"></div>
+          </div>
+          <div class="project-body">
+            <h3>Youtube thumbnail</h3>
+            <p>Thumbnail designed for maximum clicks</p>
+            <div class="tech-stack">
+              <span>Figma</span><span>Illustrator</span><span>Photoshop</span>
+              
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+      
+        <div class="project-card reveal">
+          <div class="project-img">
+            <img src="IMG_6060.JPG" alt="Ad Campaign Management" style="width:100%;height:100%;object-fit:cover;" />
+            <div class="shine"></div>
+          </div>
+          <div class="project-body">
+            <h3>Ad Campaign Management</h3>
+            <p>Media buying automation tool with ROI tracking, A/B testing, and audience segmentation.</p>
+            <div class="tech-stack">
+              <span>Python</span><span>React</span><span>PostgreSQL</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+      
+        <div class="project-card reveal reveal-delay">
+          <div class="project-img">
+            <img src="IMG_6061.JPG" alt="Mobile Fitness App" style="width:100%;height:100%;object-fit:cover;" />
+            <div class="shine"></div>
+          </div>
+          <div class="project-body">
+            <h3>AI Detector App</h3>
+            <p>An AI detection tool used to analyze text and estimate whether it was written by a human or generated by AI.</p>
+            <div class="tech-stack">
+              <span>python</span><span>Expo</span><span>Node.js</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+      
+      </div>
+      
+  </section>
+  <!-- ═══════════════════════════════ ACHIEVEMENTS ═══════════════════════════════ -->
+<section class="section achievements" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Achievements</span>
+        <h2 class="section-title">My <span class="gradient-text">Certificates</span></h2>
+        <p class="section-desc">Proof of commitment to continuous learning and growth.</p>
+      </div>
+  
+      <div class="achievements-grid">
+  
+        <div class="achievement-card reveal">
+          <div class="achievement-img">
+            <img src="github-cert.PNG" alt="GitHub Certificate" style="width:100%;height:100%;object-fit:cover;" />
+            <div class="shine"></div>
+            <div class="achievement-badge">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              Verified
+            </div>
+          </div>
+          <div class="achievement-body">
+            <div class="achievement-issuer">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+              GitHub
+            </div>
+            <h3>GitHub Foundations Certificate</h3>
+            <p>Demonstrated proficiency in Git, GitHub workflows, collaboration, and version control best practices.</p>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  
+  <!-- ═══════════════════════════════ TESTIMONIALS ═══════════════════════════════ -->
+<section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Clients <span class="gradient-text">Say</span></h2>
+        <p class="section-desc">Real feedback from people I've worked with.</p>
+      </div>
+  
+      <div class="testimonials-grid">
+  
+        <div class="testimonial-card reveal">
+          <div class="testimonial-quote">"</div>
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">Habib delivered an outstanding website for our brand. The design was modern, clean, and exactly what we envisioned. He communicates well and always meets deadlines.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div class="testimonial-author-info">
+              <strong>Adam Karimi</strong>
+              <span>TechFlow Agency</span>
+            </div>
+          </div>
+        </div>
+  
+        <div class="testimonial-card reveal reveal-delay">
+          <div class="testimonial-quote">"</div>
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">Working with Habib was a pleasure from start to finish. He redesigned our entire UI and the results were incredible — user engagement went up significantly after launch.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SM</div>
+            <div class="testimonial-author-info">
+              <strong>Sara Mansouri</strong>
+              <span>Product Manager, Nexara</span>
+            </div>
+          </div>
+        </div>
+  
+        <div class="testimonial-card reveal">
+          <div class="testimonial-quote">"</div>
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">Habib built our e-commerce platform from scratch. Fast, reliable, and beautifully designed. He also handled the media buying side which brought us real measurable results.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">YB</div>
+            <div class="testimonial-author-info">
+              <strong>Youssef Brahim</strong>
+              <span>Founder, Dropify Store</span>
+            </div>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- ═══════════════════════════════ ROLES ═══════════════════════════════ -->
+  <section class="section roles" id="roles">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">My <span class="gradient-text">Role</span></h2>
+        <p class="section-desc">What I bring to every project I work on.</p>
+      </div>
+
+      <div class="roles-grid">
+        <div class="role-card reveal">
+          <div class="role-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="4" y="8" width="32" height="24" rx="3" stroke="currentColor" stroke-width="2"/><path d="M12 28l6-8 4 5 3-3 5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>Fast, scalable, and SEO-friendly web applications built with modern stacks.</p>
+        </div>
+        <div class="role-card reveal reveal-delay">
+          <div class="role-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="6" width="28" height="28" rx="14" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="2"/><line x1="20" y1="6" x2="20" y2="14" stroke="currentColor" stroke-width="2"/><line x1="20" y1="26" x2="20" y2="34" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>User-centered design that converts visitors into loyal customers through clarity.</p>
+        </div>
+        <div class="role-card reveal">
+          <div class="role-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M8 32L20 8l12 24" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 24h16" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Graphic Design</h3>
+          <p>Visual identities, brand systems, and creative assets that tell compelling stories.</p>
+        </div>
+        <div class="role-card reveal reveal-delay">
+          <div class="role-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="8" y="14" width="10" height="18" rx="2" stroke="currentColor" stroke-width="2"/><rect x="22" y="8" width="10" height="24" rx="2" stroke="currentColor" stroke-width="2"/><line x1="4" y1="32" x2="36" y2="32" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>App Development</h3>
+          <p>Cross-platform mobile applications that feel native and perform beautifully.</p>
+        </div>
+        <div class="role-card reveal">
+          <div class="role-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M8 28c4-12 8-20 12-20s8 8 12 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="8" r="3" stroke="currentColor" stroke-width="2"/><path d="M8 20h24" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2"/></svg>
+          </div>
+          <h3>Media Buying</h3>
+          <p>ROI-driven ad campaigns across Meta, Google, and TikTok — data-backed strategy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ TEAM ═══════════════════════════════ -->
+  <section class="section team" id="team">
+    <div class="container">
+      <div class="team-inner reveal">
+        <div class="team-left">
+          <span class="section-tag">Collaboration</span>
+          <h2 class="section-title">My <span class="gradient-text">Team</span></h2>
+          <p class="team-desc">
+            I collaborate with a flexible team of creatives including product managers, developers, and designers to deliver high-quality digital products.
+          </p>
+        </div>
+        <div class="team-right">
+          <div class="team-roles">
+            <div class="team-role reveal">
+              <div class="team-role-icon">PM</div>
+              <div>
+                <strong>Product Manager</strong>
+                <p>Strategy &amp; roadmap planning</p>
+              </div>
+            </div>
+            <div class="team-role reveal reveal-delay">
+              <div class="team-role-icon">&lt;/&gt;</div>
+              <div>
+                <strong>Developers</strong>
+                <p>Frontend &amp; backend engineering</p>
+              </div>
+            </div>
+            <div class="team-role reveal">
+              <div class="team-role-icon">✦</div>
+              <div>
+                <strong>Graphic Designer</strong>
+                <p>Visual identity &amp; assets</p>
+              </div>
+            </div>
+            <div class="team-role reveal reveal-delay">
+              <div class="team-role-icon">UI</div>
+              <div>
+                <strong>Web Developer</strong>
+                <p>Responsive UI &amp; integrations</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ WHAT / WHY / HOW ═══════════════════════════════ -->
+  <section class="section approach" id="approach">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Process</span>
+        <h2 class="section-title">The <span class="gradient-text">Approach</span></h2>
+      </div>
+
+      <div class="wwh-grid">
+        <div class="wwh-card reveal">
+          <div class="wwh-label">THE WHAT</div>
+          <p>I design and build modern digital products for brands and startups.</p>
+        </div>
+        <div class="wwh-card reveal reveal-delay">
+          <div class="wwh-label">THE WHY</div>
+          <p>Most businesses struggle with outdated and ineffective websites. I focus on creating experiences that actually perform and stand out.</p>
+        </div>
+        <div class="wwh-card wwh-how reveal">
+          <div class="wwh-label">THE HOW</div>
+          <div class="steps">
+            <div class="step">
+              <div class="step-num">01</div>
+              <div class="step-body">
+                <strong>Strategy</strong>
+                <p>Research, goals, roadmap</p>
+              </div>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="step">
+              <div class="step-num">02</div>
+              <div class="step-body">
+                <strong>Design</strong>
+                <p>Wireframes, prototypes</p>
+              </div>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="step">
+              <div class="step-num">03</div>
+              <div class="step-body">
+                <strong>Development</strong>
+                <p>Clean, scalable code</p>
+              </div>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="step">
+              <div class="step-num">04</div>
+              <div class="step-body">
+                <strong>Optimization</strong>
+                <p>Performance, SEO, launch</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CTA ═══════════════════════════════ -->
+  <section class="section cta" id="cta">
+    <div class="container">
+      <div class="cta-card reveal">
+        <div class="cta-orb cta-orb-1"></div>
+        <div class="cta-orb cta-orb-2"></div>
+        <span class="section-tag">Let's Connect</span>
+        <h2>Ready to <span class="gradient-text">collaborate?</span></h2>
+        <p>Have a project in mind? Let's build something extraordinary together.</p>
+        <a href="#contact" class="btn btn-primary btn-lg">
+          <span>Let's Work Together</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT ═══════════════════════════════ -->
+  <div class="contact-links">
+
+    <a href="https://github.com/habibbentoumi12-maker" target="_blank" rel="noopener" class="contact-link reveal">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+      </div>
+      <div class="contact-info">
+        <strong>GitHub</strong>
+        <span>@habibbentoumi</span>
+      </div>
+      <div class="contact-arrow">→</div>
+    </a>
+  
+    <a href="mailto:habibbentoumi12@gmail.com" class="contact-link reveal reveal-delay">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+      </div>
+      <div class="contact-info">
+        <strong>Email</strong>
+        <span>habibbentoumi12ggmail.com</span>
+      </div>
+      <div class="contact-arrow">→</div>
+    </a>
+  
+    <a href="tel:0781829465" class="contact-link reveal">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      </div>
+      <div class="contact-info">
+        <strong>Phone</strong>
+        <span>0781829465</span>
+      </div>
+      <div class="contact-arrow">→</div>
+    </a>
+  
+    <a href="https://www.instagram.com/red_falconn10?igsh=MXQ2NTY4NHIzYWNvdw==" target="_blank" rel="noopener" class="contact-link reveal reveal-delay">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </div>
+      <div class="contact-info">
+        <strong>Instagram</strong>
+        <span>@Red Falcon</span>
+      </div>
+      <div class="contact-arrow">→</div>
+    </a>
+  
+    <a href="https://www.facebook.com/share/1EDisTQVgt/?mibextid=wwXIfr" target="_blank" rel="noopener" class="contact-link reveal">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </div>
+      <div class="contact-info">
+        <strong>Facebook</strong>
+        <span>Red Falcon</span>
+      </div>
+      <div class="contact-arrow">→</div>
+    </a>
+    <a href="https://www.linkedin.com/in/habib-bentoumi-4a6a993b9" target="_blank" rel="noopener" class="contact-link reveal reveal-delay">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </div>
+        <div class="contact-info">
+          <strong>LinkedIn</strong>
+          <span>Habib Bentoumi</span>
+        </div>
+        <div class="contact-arrow">→</div>
+      </a>
+      
+  
+  </div>
+  
+
+  <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">HB<span class="dot">.</span></div>
+        <p class="footer-text">© Bentoumi Habib — All rights reserved</p>
+        <div class="footer-links">
+          <a href="#hero">Top</a>
+          <a href="#projects">Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
